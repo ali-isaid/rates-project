@@ -1,0 +1,7 @@
+# Python environment: built on this Mac, never uploaded
+.venv/
+
+# files Python, Jupyter and macOS create by themselves
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
